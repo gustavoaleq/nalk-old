@@ -1,0 +1,34 @@
+{
+    "nalk.com.br": {
+        "siteId": "tyLZqgvfkBZCxGePFyAGcjKjERjZsxAi",
+        "siteSecret": "OKBeMmw0r29IlatIubdIgSUKOMSPZFkwQaKa9nbwaHtirhfynI2RyUjU8QRaOgCy",
+        "blogId": 1,
+        "compression": true,
+        "webhookToken": "46bbd36733ad6113a8008ef39d7529ea",
+        "home_url": "https:\/\/nalk.com.br",
+        "admin_url": "https:\/\/nalk.com.br\/wp-admin\/",
+        "hosting": "unknown",
+        "alwaysBuffer": true,
+        "isEzoicActive": false,
+        "isApoActive": false,
+        "isNginxHelperActive": false,
+        "isLateIntegrationInitRequired": false,
+        "isDlmActive": false,
+        "isWoocommerceCacheHandlerActive": false,
+        "isWoocommerceActive": false,
+        "isAeliaCurrencySwitcherActive": false,
+        "isGeoTargetingWPActive": false,
+        "dlm_downloading_url": null,
+        "dlm_download_endpoint": null,
+        "pluginVersion": "1.15.3",
+        "options_cache": {
+            "cache_handler_cache_handler": false,
+            "woocommerce_default_customer_address": false,
+            "wc_aelia_currency_switcher": {
+                "ipgeolocation_enabled": null
+            }
+        },
+        "additional_domains": []
+    },
+    "config_path": "87626dbb0aa68958df121b86881471af"
+}

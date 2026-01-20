@@ -1,0 +1,1275 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "Finabyte - Template kit for Saas Fintech services",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/kitdemo.moxcreative.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Loan",
+            "screenshot": "screenshots\/loan.jpg",
+            "source": "templates\/loan.json",
+            "preview_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/template-kit\/loan\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Service detail",
+            "screenshot": "screenshots\/service-detail.jpg",
+            "source": "templates\/service-detail.json",
+            "preview_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/template-kit\/service-detail\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.jpg",
+            "source": "templates\/services.json",
+            "preview_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/template-kit\/services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "About us",
+            "screenshot": "screenshots\/about-us.jpg",
+            "source": "templates\/about-us.json",
+            "preview_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/template-kit\/about-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Pricing plan",
+            "screenshot": "screenshots\/pricing-plan.jpg",
+            "source": "templates\/pricing-plan.json",
+            "preview_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/template-kit\/pricing-plan\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Team",
+            "screenshot": "screenshots\/team.jpg",
+            "source": "templates\/team.json",
+            "preview_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/template-kit\/team\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Help Center",
+            "screenshot": "screenshots\/help-center.jpg",
+            "source": "templates\/help-center.json",
+            "preview_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/template-kit\/help-center\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Contact us",
+            "screenshot": "screenshots\/contact-us.jpg",
+            "source": "templates\/contact-us.json",
+            "preview_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/template-kit\/contact-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Homepage",
+            "screenshot": "screenshots\/homepage.jpg",
+            "source": "templates\/homepage.json",
+            "preview_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/template-kit\/homepage\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Finabyte - Error 404",
+            "screenshot": "screenshots\/finabyte-error-404.jpg",
+            "source": "templates\/finabyte-error-404.json",
+            "preview_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/?elementor_library=finabyte-error-404",
+            "type": "error-404",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-404",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "error-404",
+                "elementor_pro_conditions": [
+                    "include\/singular\/not_found404"
+                ],
+                "additional_template_information": [
+                    "This is a \"Error 404\" template for Elementor Pro.",
+                    "This template will display on: 404 Page."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Finabyte - Single post",
+            "screenshot": "screenshots\/finabyte-single-post.jpg",
+            "source": "templates\/finabyte-single-post.json",
+            "preview_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/?elementor_library=finabyte-single-post",
+            "type": "single-post",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "single-post",
+                "elementor_pro_conditions": [
+                    "include\/singular\/post"
+                ],
+                "additional_template_information": [
+                    "This is a \"Single Post\" template for Elementor Pro.",
+                    "This template will display on: Posts."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Finabyte - Archive Blog",
+            "screenshot": "screenshots\/finabyte-archive-blog.jpg",
+            "source": "templates\/finabyte-archive-blog.json",
+            "preview_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/?elementor_library=finabyte-archive-blog",
+            "type": "archive",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-blog",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "archive",
+                "elementor_pro_conditions": [
+                    "include\/archive"
+                ],
+                "additional_template_information": [
+                    "This is a \"Archive\" template for Elementor Pro.",
+                    "This template will display on: All Archives."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Finabyte - Footer",
+            "screenshot": "screenshots\/finabyte-footer.jpg",
+            "source": "templates\/finabyte-footer.json",
+            "preview_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/?elementor_library=finabyte-footer",
+            "type": "footer",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "footer",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Footer\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Finabyte - Header",
+            "screenshot": "screenshots\/finabyte-header.jpg",
+            "source": "templates\/finabyte-header.json",
+            "preview_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/?elementor_library=finabyte-header",
+            "type": "header",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "header",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Header\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "ElementsKit Lite",
+            "version": "2.9.0",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Skyboot Custom Icons for Elementor - Elementor Icons library",
+            "version": "1.0.6",
+            "file": "skyboot-custom-icons-for-elementor\/skyboot-custom-icons-for-elementor.php",
+            "author": "Skybootstrap"
+        },
+        {
+            "name": "Elementor Pro",
+            "version": "3.14.1",
+            "file": "elementor-pro\/elementor-pro.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [
+        {
+            "filename": "bg_img-1.png",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/bg_img-1-800x389.png",
+            "templates": [
+                {
+                    "source": "templates\/loan.json",
+                    "name": "Loan"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service detail"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/pricing-plan.json",
+                    "name": "Pricing plan"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/help-center.json",
+                    "name": "Help Center"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact us"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/finabyte-error-404.json",
+                    "name": "Finabyte - Error 404"
+                },
+                {
+                    "source": "templates\/finabyte-archive-blog.json",
+                    "name": "Finabyte - Archive Blog"
+                }
+            ],
+            "filesize": 122313,
+            "dimensions": [
+                1728,
+                840
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/free-vector\/deep-blue-background_763788.htm"
+        },
+        {
+            "filename": "woman-with-laptop-using-credit-card.jpg",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/woman-with-laptop-using-credit-card-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/loan.json",
+                    "name": "Loan"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 141733,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-DZ35VKV"
+        },
+        {
+            "filename": "banner1.png",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/banner1.png",
+            "templates": [
+                {
+                    "source": "templates\/loan.json",
+                    "name": "Loan"
+                },
+                {
+                    "source": "templates\/pricing-plan.json",
+                    "name": "Pricing plan"
+                },
+                {
+                    "source": "templates\/help-center.json",
+                    "name": "Help Center"
+                }
+            ],
+            "filesize": 32331,
+            "dimensions": [
+                640,
+                640
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "freelancer-using-laptop-and-camera-for-recording-video.jpg",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/freelancer-using-laptop-and-camera-for-recording-video-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/loan.json",
+                    "name": "Loan"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service detail"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/pricing-plan.json",
+                    "name": "Pricing plan"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 110373,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-UHUGGPW"
+        },
+        {
+            "filename": "img_2.png",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/img_2.png",
+            "templates": [
+                {
+                    "source": "templates\/loan.json",
+                    "name": "Loan"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 155680,
+            "dimensions": [
+                548,
+                651
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "bg_top.png",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/bg_top.png",
+            "templates": [
+                {
+                    "source": "templates\/loan.json",
+                    "name": "Loan"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 83921,
+            "dimensions": [
+                700,
+                348
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/free-vector\/deep-blue-background_763788.htm"
+        },
+        {
+            "filename": "10.jpg",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/10.jpg",
+            "templates": [
+                {
+                    "source": "templates\/loan.json",
+                    "name": "Loan"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 24270,
+            "dimensions": [
+                374,
+                374
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/a-cropped-shot-of-people-from-different-countries--AK3VTBZ"
+        },
+        {
+            "filename": "8.jpg",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/8.jpg",
+            "templates": [
+                {
+                    "source": "templates\/loan.json",
+                    "name": "Loan"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 26601,
+            "dimensions": [
+                374,
+                374
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/a-cropped-shot-of-people-from-different-countries--AK3VTBZ"
+        },
+        {
+            "filename": "2.jpg",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/loan.json",
+                    "name": "Loan"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 18115,
+            "dimensions": [
+                378,
+                378
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/a-cropped-shot-of-people-from-different-countries--AK3VTBZ"
+        },
+        {
+            "filename": "bg_img2.png",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/bg_img2.png",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service detail"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 68085,
+            "dimensions": [
+                650,
+                650
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "man-surfing-the-internet-using-smart-phone.jpg",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/man-surfing-the-internet-using-smart-phone-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service detail"
+                }
+            ],
+            "filesize": 89690,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-XYZWJG8"
+        },
+        {
+            "filename": "friendly-african-american-shop-assistant-using-pos-terminal-to-input-orders-at-restaurant.jpg",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/friendly-african-american-shop-assistant-using-pos-terminal-to-input-orders-at-restaurant-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service detail"
+                }
+            ],
+            "filesize": 98352,
+            "dimensions": [
+                1280,
+                854
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-ACRT26U"
+        },
+        {
+            "filename": "send.png",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/send.png",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service detail"
+                }
+            ],
+            "filesize": 4087,
+            "dimensions": [
+                233,
+                77
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "recive.png",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/recive.png",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service detail"
+                }
+            ],
+            "filesize": 3752,
+            "dimensions": [
+                232,
+                77
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "card_img_1.png",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/card_img_1.png",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service detail"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 35141,
+            "dimensions": [
+                562,
+                552
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "coin.png",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/coin.png",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service detail"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 18455,
+            "dimensions": [
+                656,
+                264
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "portrait-of-young-male-barista-at-coffee-shop-kitchen-counter.jpg",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/portrait-of-young-male-barista-at-coffee-shop-kitchen-counter-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service detail"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/pricing-plan.json",
+                    "name": "Pricing plan"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 149278,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-GNCC8XX"
+        },
+        {
+            "filename": "bookstore-shop-exterior-with-books-and-textbooks-in-showcase-.jpg",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/bookstore-shop-exterior-with-books-and-textbooks-in-showcase--800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service detail"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/pricing-plan.json",
+                    "name": "Pricing plan"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 199839,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-E7CQ8RD"
+        },
+        {
+            "filename": "cinema-movie-streaming.jpg",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/cinema-movie-streaming-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service detail"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/pricing-plan.json",
+                    "name": "Pricing plan"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 193007,
+            "dimensions": [
+                1280,
+                854
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PK5ATCH"
+        },
+        {
+            "filename": "charming-young-asian-businesswoman-owner-wearing-an-apron-holding-a-tablet-in-front-of-a-coffee-shop.jpg",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/charming-young-asian-businesswoman-owner-wearing-an-apron-holding-a-tablet-in-front-of-a-coffee-shop-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 118891,
+            "dimensions": [
+                1280,
+                854
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-GKBLDMB"
+        },
+        {
+            "filename": "phone_img_1.png",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/phone_img_1.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 15991,
+            "dimensions": [
+                295,
+                602
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "bg_footer_center.png",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/bg_footer_center.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 92372,
+            "dimensions": [
+                600,
+                600
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/free-vector\/deep-blue-background_763788.htm"
+        },
+        {
+            "filename": "happy-couple-celebrating-while-using-credit-card-and-online-banking-at-home-.jpg",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/happy-couple-celebrating-while-using-credit-card-and-online-banking-at-home--800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 120352,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-LA534MG"
+        },
+        {
+            "filename": "logo-1.png",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/logo-1.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 2063,
+            "dimensions": [
+                178,
+                100
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logo-2.png",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/logo-2.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 1811,
+            "dimensions": [
+                178,
+                100
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logo-3.png",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/logo-3.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 2079,
+            "dimensions": [
+                178,
+                100
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logo-4.png",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/logo-4.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 2193,
+            "dimensions": [
+                178,
+                100
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logo-5.png",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/logo-5.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 2300,
+            "dimensions": [
+                178,
+                100
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logo-11.png",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/logo-11.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 1900,
+            "dimensions": [
+                178,
+                100
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "3.jpg",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 20275,
+            "dimensions": [
+                378,
+                378
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/a-cropped-shot-of-people-from-different-countries--AK3VTBZ"
+        },
+        {
+            "filename": "13.jpg",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/13.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 25005,
+            "dimensions": [
+                376,
+                376
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/a-cropped-shot-of-people-from-different-countries--AK3VTBZ"
+        },
+        {
+            "filename": "16.jpg",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/16.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 23472,
+            "dimensions": [
+                376,
+                376
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/a-cropped-shot-of-people-from-different-countries--AK3VTBZ"
+        },
+        {
+            "filename": "woman-use-of-mobile-phone-online.jpg",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/woman-use-of-mobile-phone-online-800x422.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About us"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 90198,
+            "dimensions": [
+                1280,
+                675
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-VB96C9M"
+        },
+        {
+            "filename": "15.jpg",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/15.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 18760,
+            "dimensions": [
+                376,
+                376
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/a-cropped-shot-of-people-from-different-countries--AK3VTBZ"
+        },
+        {
+            "filename": "9.jpg",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/9.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 22542,
+            "dimensions": [
+                374,
+                374
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/a-cropped-shot-of-people-from-different-countries--AK3VTBZ"
+        },
+        {
+            "filename": "11.jpg",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/11.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 24397,
+            "dimensions": [
+                374,
+                374
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/a-cropped-shot-of-people-from-different-countries--AK3VTBZ"
+        },
+        {
+            "filename": "portrait-of-multi-cultural-business-team-outside-modern-office-building.jpg",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/portrait-of-multi-cultural-business-team-outside-modern-office-building-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 158747,
+            "dimensions": [
+                1280,
+                853
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-EY5SQP3"
+        },
+        {
+            "filename": "card_header.png",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/08\/card_header.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 55589,
+            "dimensions": [
+                648,
+                651
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "Logo_finabyte_.png",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/07\/Logo_finabyte_.png",
+            "templates": [
+                {
+                    "source": "templates\/finabyte-footer.json",
+                    "name": "Finabyte - Footer"
+                }
+            ],
+            "filesize": 12098,
+            "dimensions": [
+                442,
+                142
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "Google-Play-eng.png",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/07\/Google-Play-eng.png",
+            "templates": [
+                {
+                    "source": "templates\/finabyte-footer.json",
+                    "name": "Finabyte - Footer"
+                }
+            ],
+            "filesize": 5347,
+            "dimensions": [
+                216,
+                64
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "App-Store-eng.png",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/07\/App-Store-eng.png",
+            "templates": [
+                {
+                    "source": "templates\/finabyte-footer.json",
+                    "name": "Finabyte - Footer"
+                }
+            ],
+            "filesize": 3976,
+            "dimensions": [
+                216,
+                64
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "Logo_finabyte_w.png",
+            "thumbnail_url": "https:\/\/kitdemo.moxcreative.com\/finabyte\/wp-content\/uploads\/sites\/12\/2023\/07\/Logo_finabyte_w.png",
+            "templates": [
+                {
+                    "source": "templates\/finabyte-header.json",
+                    "name": "Finabyte - Header"
+                }
+            ],
+            "filesize": 11198,
+            "dimensions": [
+                442,
+                142
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        }
+    ]
+}

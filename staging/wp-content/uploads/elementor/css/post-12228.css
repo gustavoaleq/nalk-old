@@ -1,0 +1,19 @@
+.elementor-12228 .elementor-element.elementor-element-1fe42b2c{--display:flex;--justify-content:center;--gap:8px 8px;--row-gap:8px;--column-gap:8px;border-style:solid;--border-style:solid;border-width:0px 0px 4px 0px;--border-top-width:0px;--border-right-width:0px;--border-bottom-width:4px;--border-left-width:0px;border-color:#02010100;--border-color:#02010100;--padding-top:0px;--padding-bottom:0px;--padding-left:4px;--padding-right:4px;}.elementor-12228 .elementor-element.elementor-element-1fe42b2c:hover{border-style:solid;border-width:0px 0px 4px 0px;--border-top-width:0px;--border-right-width:0px;--border-bottom-width:4px;--border-left-width:0px;border-color:#B7D11F;--border-color:#B7D11F;}.elementor-12228 .elementor-element.elementor-element-1fe42b2c, .elementor-12228 .elementor-element.elementor-element-1fe42b2c::before{--border-transition:0.5s;}.elementor-12228 .elementor-element.elementor-element-38a825e7 > .elementor-widget-container{margin:0px 0px -4px 0px;}.elementor-12228 .elementor-element.elementor-element-38a825e7 .elementor-icon-wrapper{text-align:center;}.elementor-12228 .elementor-element.elementor-element-38a825e7 .elementor-icon{font-size:20px;}.elementor-12228 .elementor-element.elementor-element-38a825e7 .elementor-icon svg{height:20px;}.elementor-12228 .elementor-element.elementor-element-132efe14 > .elementor-widget-container{margin:0px 0px -16px 0px;padding:0px 8px 0px 8px;}.elementor-12228 .elementor-element.elementor-element-132efe14{text-align:center;color:var( --e-global-color-primary );font-family:"Gantari", Sans-serif;font-size:14px;font-weight:500;line-height:1.2em;}@media(max-width:1024px){.elementor-12228 .elementor-element.elementor-element-132efe14{font-size:15px;}}@media(max-width:767px){.elementor-12228 .elementor-element.elementor-element-132efe14{font-size:14px;}}/* Start custom CSS for container, class: .elementor-element-1fe42b2c */.elementor-12228 .elementor-element.elementor-element-1fe42b2c {
+  cursor: pointer;
+}
+
+.elementor-12228 .elementor-element.elementor-element-1fe42b2c:hover {
+  transform: scale(1.05);
+}
+
+.elementor-12228 .elementor-element.elementor-element-1fe42b2c:focus {
+  border-bottom: 4px solid #B7D11F;
+}
+
+.elementor-12228 .elementor-element.elementor-element-1fe42b2c:focus .mudacor {
+    color: #B7D11F;
+}
+
+.elementor-12228 .elementor-element.elementor-element-1fe42b2c:focus .mudacor .elementor-icon svg path {
+    fill: #B7D11F;
+}/* End custom CSS */
